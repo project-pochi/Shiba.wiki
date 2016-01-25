@@ -35,6 +35,7 @@ CREATE TABLE IF NOT EXISTS users (
 ### sitters
 ```sql
 CREATE TABLE IF NOT EXISTS sitters (
+      id bigint(20) unsigned not null,
       user_id bigint(20) unsigned not null,
       residence_type_id int(4) unsigned not null,
       has_dog_from int(4) unsigned not null,
@@ -78,5 +79,4 @@ CREATE TABLE IF NOT EXISTS dogs (
 ```
 
 ### photos
-```sql
-```
+※ 要検討
