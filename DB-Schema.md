@@ -38,6 +38,7 @@ CREATE TABLE IF NOT EXISTS sitters (
       id bigint(20) unsigned not null,
       user_id bigint(20) unsigned not null,
       residence_type_id int(4) unsigned not null,
+      capacity_type_id int(4) unsigned not null,
       has_dog_from int(4) unsigned not null,
       disabled tinyint(1) not null default 0,
       created_at int(10) unsigned not null,
@@ -48,6 +49,26 @@ CREATE TABLE IF NOT EXISTS sitters (
 ```
 
 #### residence_types
+```sql
+CREATE TABLE IF NOT EXISTS residence_types (
+      id int(4) unsigned not null,
+      residence_type varchar(32) not null default '',
+      created_at int(10) unsigned not null,
+      updated_at int(10) unsigned not null,
+      PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+```
+
+#### capacity_types
+```sql
+CREATE TABLE IF NOT EXISTS capacity_types (
+      id int(4) unsigned not null,
+      capacity varchar(32) not null default '',
+      created_at int(10) unsigned not null,
+      updated_at int(10) unsigned not null,
+      PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+```
 
 #### sitter_attributes
 
@@ -71,7 +92,16 @@ CREATE TABLE IF NOT EXISTS dogs (
 ```
 
 #### dog_types
-
+```sql
+CREATE TABLE IF NOT EXISTS dog_types (
+      id int(4) unsigned not null,
+      kind varchar(32) not null default '',
+      size enum('big', 'middle', 'small') default null,
+      created_at int(10) unsigned not null,
+      updated_at int(10) unsigned not null,
+      PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+```
 #### dog_attributes
 
 ### reviews
