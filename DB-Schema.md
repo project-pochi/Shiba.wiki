@@ -1,6 +1,7 @@
 ## table list
 * users
 * sitters
+    * residence_types
 * dogs
 * reviews
 * photos
@@ -32,7 +33,7 @@ CREATE TABLE IF NOT EXISTS users (
 ```sql
 CREATE TABLE IF NOT EXISTS sitters (
       user_id bigint(20) unsigned not null,
-      residence_type int(4) unsigned not null,
+      residence_type_id int(4) unsigned not null,
       has_dog_from int(4) unsigned not null,
       disabled int(4) unsigned not null,
       created_at int(10) unsigned not null,
