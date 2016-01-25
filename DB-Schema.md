@@ -9,7 +9,7 @@
 ### users
 ```sql
 CREATE TABLE IF NOT EXISTS users (
-      user_id bigint(20) unsigned not null,
+      id bigint(20) unsigned not null,
       first_name varchar(32) not null default '',
       last_name varchar(32) not null default '',
       encrypted_email_address varchar(100) not null default '',
