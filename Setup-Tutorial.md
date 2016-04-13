@@ -11,17 +11,18 @@ http://brew.sh/index_ja.html
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-### Docker
+### Docker Tools
+#### Docker
 ```bash
 $ brew install docker
 ```
 
-### Docker Machine
+#### Docker Machine
 ```bash
 $ brew install docker-machine
 ```
 
-### Docker Compose
+#### Docker Compose
 ```bash
 $ brew install docker-compose
 ```
