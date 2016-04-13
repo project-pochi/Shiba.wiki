@@ -3,6 +3,7 @@
 ## Download Tools
 ### VirtualBox
 https://www.virtualbox.org/wiki/Downloads
+please install version >= 5.x
 
 ### Homebrew
 http://brew.sh/index_ja.html
