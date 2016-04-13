@@ -63,6 +63,7 @@ $ docker-machine ip dev
 ## Setup Application
 ### Build Docker Images and Start Containers
 ```bash
+# @~/path/to/workspace/shiba
 $ docker-compose build
 ...
 
