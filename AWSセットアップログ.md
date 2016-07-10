@@ -1,5 +1,6 @@
+# Webサーバー
 ## EC2インスタンス
-ec2-54-238-221-5.ap-northeast-1.compute.amazonaws.com
+shiba1
 
 ## users
 taishi
@@ -77,3 +78,17 @@ Pulling mysql (mysql:5.6.26)...
 nginx.conf 直したらいけた
 https://github.com/project-pochi/Shiba/commit/9c0ef285f6ce1b283fc77d6d71c1bc4b1fee70b8
 
+
+# メールサーバー
+## EC2インスタンス
+doberman1
+
+## Elastic IP
+doberman1に設定
+
+## Route53
+Aレコード mail.wanpaku.dog : valueはElastic IP
+MXレコード wanpaku.dog : valueは 10 mail.wanpaku.dog.
+
+## users
+pochi
