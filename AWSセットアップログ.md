@@ -87,8 +87,73 @@ doberman1
 doberman1に設定
 
 ## Route53
-Aレコード mail.wanpaku.dog : valueはElastic IP
-MXレコード wanpaku.dog : valueは 10 mail.wanpaku.dog.
+* Aレコード mail.wanpaku.dog : valueはElastic IP
+* MXレコード wanpaku.dog : valueは 10 mail.wanpaku.dog.
 
 ## users
 pochi
+
+## セットアップ
+```bash
+# sudo su pochi
+$ sudo yum install postfix
+
+We trust you have received the usual lecture from the local System
+Administrator. It usually boils down to these three things:
+
+    #1) Respect the privacy of others.
+    #2) Think before you type.
+    #3) With great power comes great responsibility.
+
+[sudo] password for pochi: 
+Loaded plugins: priorities, update-motd, upgrade-helper
+amzn-main/latest
+...
+```
+
+以下の記事に則って config ファイルの設定
+http://dev.classmethod.jp/cloud/aws/mail_server_with_postfix_and_dovecot/
+
+```bash
+$ sudo vim /etc/postfix/main.cf
+```
+
+各種サービス設定
+
+```bash
+$ sudo service saslauthd start
+[sudo] password for pochi: 
+Starting saslauthd:
+$ sudo chkconfig saslauthd on
+$ sudo alternatives --config mta
+
+There are 2 programs which provide 'mta'.
+
+  Selection    Command
+-----------------------------------------------
+*+ 1           /usr/sbin/sendmail.sendmail
+   2           /usr/sbin/sendmail.postfix
+
+Enter to keep the current selection[+], or type selection number: 2
+
+$ sudo service sendmail stop
+Shutting down sm-client:                                   [  OK  ]
+Shutting down sendmail:                                    [  OK  ]
+
+$ sudo chkconfig sendmail off
+
+$ sudo service postfix start
+Starting postfix:                                          [  OK  ]
+
+$ sudo chkconfig postfix on
+```
+
+ユーザー作成
+```bash
+$ sudo useradd taishi.hiraga
+$ sudo passwd taishi.hiraga
+
+$ su taishi.hiraga
+$ cd
+$ mkdir Maildir
+```
