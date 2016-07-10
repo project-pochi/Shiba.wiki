@@ -190,3 +190,10 @@ Starting Dovecot Imap:                                     [  OK  ]
 
 $ sudo chkconfig dovecot on
 ```
+
+### Gmail 設定
+smtpサーバーとpopサーバーそれぞれを登録
+途中エラーコードに合わせてpopサーバーの設定いじった
+
+### ユーザー追加
+上記と同様にメンバー分のユーザーを作ってホームディレクトリに受信箱設置
