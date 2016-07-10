@@ -93,7 +93,7 @@ doberman1に設定
 ## users
 pochi
 
-## セットアップ
+## smtpサーバーセットアップ
 ```bash
 # sudo su pochi
 $ sudo yum install postfix
@@ -167,3 +167,26 @@ _ここからが時間かかった_
 
 次やる時は寝て待つ
 
+### popサーバー
+```bash
+$ sudo su pochi
+$ sudo yum install dovecot
+読み込んだプラグイン:priorities, update-motd, upgrade-helper
+依存性の解決をしています
+--> トランザクションの確認を実行しています。
+---> パッケージ dovecot.x86_64 1:2.2.10-5.17.amzn1 を インストール
+--> 依存性解決を終了しました。
+...
+```
+
+configファイルの設定
+
+http://dev.classmethod.jp/cloud/aws/mail_server_with_postfix_and_dovecot/
+
+### サービスの起動
+```bash
+$ sudo service dovecot start
+Starting Dovecot Imap:                                     [  OK  ]
+
+$ sudo chkconfig dovecot on
+```
