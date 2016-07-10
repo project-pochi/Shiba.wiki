@@ -157,3 +157,13 @@ $ su taishi.hiraga
 $ cd
 $ mkdir Maildir
 ```
+
+### name serverの変更
+参照: http://tech.tanaka733.net/entry/2013/09/15/%E3%81%8A%E5%90%8D%E5%89%8D.com_%E3%81%A7%E5%8F%96%E3%81%A3%E3%81%9F%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%92_Amazon_Route53%E3%81%A7%E7%AE%A1%E7%90%86%E3%81%97%E3%80%81%E3%82%B5%E3%83%96%E3%83%89
+
+お名前NAVIから wanpaku.dog のname serverをawsのものに変更
+
+_ここからが時間かかった_
+
+次やる時は寝て待つ
+
