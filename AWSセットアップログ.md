@@ -55,4 +55,21 @@ ERROR: Couldn't connect to Docker daemon at http+docker://localunixsocket - is i
 If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
 ```
 
-一度ログアウトしてもう一度 pochi ユーザーになったらいけた
+_*一度ログアウトしてもう一度 pochi ユーザーになったらいけた*_
+
+
+```bash
+$ docker-compose build
+mysql uses an image, skipping
+Building web
+Step 1 : FROM rails:onbuild
+...
+```
+
+```bash
+$ docker-compose up
+Pulling mysql (mysql:5.6.26)...
+5.6.26: Pulling from library/mysql
+...
+```
+
