@@ -1,12 +1,13 @@
-### EC2インスタンス
+## EC2インスタンス
 ec2-54-238-221-5.ap-northeast-1.compute.amazonaws.com
 
-### users
+## users
 taishi
 pochi
 
-### @pochi
+## @pochi
 
+### Docker関連
 ```bash
 ## git
 $ sudo yum install git
@@ -21,3 +22,6 @@ $ sudo su -
 # exit
 $ echo 'export PATH="/usr/local/bin:$PATH"' >> ~/.bashrc
 $ source ~/.bashrc
+```
+
+### build
