@@ -73,3 +73,7 @@ Pulling mysql (mysql:5.6.26)...
 ...
 ```
 
+### nginx.conf 直す
+nginx.conf 直したらいけた
+https://github.com/project-pochi/Shiba/commit/9c0ef285f6ce1b283fc77d6d71c1bc4b1fee70b8
+
