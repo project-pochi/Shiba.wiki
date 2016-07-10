@@ -25,3 +25,34 @@ $ source ~/.bashrc
 ```
 
 ### build
+```bash
+$ docker-compose build
+mysql uses an image, skipping
+Building web
+ERROR: Couldn't connect to Docker daemon at http+docker://localunixsocket - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+
+$ sudo service docker start
+[sudo] password for pochi: 
+Starting cgconfig service:                                 [  OK  ]
+Starting docker:	.                                  [  OK  ]
+[pochi@ip-172-31-24-218 shiba]$ sudo chkconfig docker on
+[pochi@ip-172-31-24-218 shiba]$ docker-compose build
+mysql uses an image, skipping
+Building web
+ERROR: Couldn't connect to Docker daemon at http+docker://localunixsocket - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+
+$ sudo usermod -aG docker pochi
+
+$ docker-compose build
+mysql uses an image, skipping
+Building web
+ERROR: Couldn't connect to Docker daemon at http+docker://localunixsocket - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+```
+
+一度ログアウトしてもう一度 pochi ユーザーになったらいけた
